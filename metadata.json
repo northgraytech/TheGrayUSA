@@ -1,0 +1,6 @@
+{
+  "name": "TheGrayUSA LLC",
+  "description": "Professional corporate website for TheGrayUSA LLC, a family-owned holding company based in Lewisville, NC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

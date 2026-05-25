@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  
+  --color-primary-navy: #0B1220;
+  --color-secondary-gunmetal: #1B2430;
+  --color-primary-text: #F5F7FA;
+  --color-secondary-text: #B8C2CC;
+  --color-main-accent: #2F6BFF;
+  --color-secondary-accent: #6E7B8B;
+  --color-highlight-cta: #C1121F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-primary-text);
+  background-color: var(--color-primary-navy);
+}
+
+/* Custom scrollbar to keep layout premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary-navy);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-main-accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-highlight-cta);
+}
+
